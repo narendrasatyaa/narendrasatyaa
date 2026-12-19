@@ -15,13 +15,14 @@
 
 ### About Me
 
-I am an Informatics Engineering undergraduate student with a strong passion for software development, system architecture, and user experience. I am currently expanding my skill set into mobile application development and exploring artificial intelligence integrations.
+I am a final-year Informatics Engineering student at Universitas Muhammadiyah Surakarta with a strong passion for software engineering, enterprise application development, and system architecture. I have hands-on experience building business-oriented applications, managing databases, and integrating APIs to develop practical software solutions.
 
-* **Education:** 6th Semester at Universitas Muhammadiyah Surakarta (GPA: 3.72/4.00)
-* **Current Role:** IT Intern at UPT Perpustakaan & Layanan Digital UMS, building a comprehensive POS system using Laravel 13.
-* **Academic Role:** Web Programming Lab Assistant at UMS.
-* **Current Focus:** Mastering Flutter/Dart for Mobile App Development, and implementing AI API integrations.
-* **Let's discuss:** Frontend Development, UI/UX Design, Cloud Architecture, or System Integration.
+- **Education:** Final-Year Informatics Engineering Student at Universitas Muhammadiyah Surakarta (Expected Graduation: 2027).
+- **Experience:** Hands-on experience in enterprise application development, including document management, logistics systems, and Point of Sale (POS) applications.
+- **Academic Role:** Web Programming Laboratory Assistant at UMS.
+- **Core Technologies:** PHP, Laravel, JavaScript, MySQL, PostgreSQL, Docker, and Git.
+- **Current Focus:** Exploring native Apple development with SwiftUI, Flutter/Dart, and AI API integrations.
+- **Let's discuss:** Software Engineering, Full-Stack Development, System Architecture, API Integration, or UI/UX Design.
 
 ### Let's Connect
 
